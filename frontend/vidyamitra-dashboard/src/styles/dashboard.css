@@ -1,0 +1,129 @@
+.dashboard{
+  max-width:1100px;
+  margin:auto;
+  padding:30px;
+  font-family:Arial;
+}
+
+.dashboard-title{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.card{
+  background:white;
+  border-radius:10px;
+  padding:20px;
+  margin-bottom:20px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.score{
+  font-size:28px;
+  font-weight:bold;
+  color:#4CAF50;
+}
+
+.skill{
+  margin-bottom:10px;
+}
+
+.skill-name{
+  margin-bottom:5px;
+}
+
+.skill-bar{
+  background:#eee;
+  height:10px;
+  border-radius:5px;
+}
+
+.skill-fill{
+  background:#4CAF50;
+  height:10px;
+  border-radius:5px;
+}
+
+.plan-step{
+  margin-bottom:10px;
+}
+
+.job{
+  margin-bottom:10px;
+}
+
+.video-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  gap:10px;
+}
+
+.video{
+  background:#f5f5f5;
+  padding:10px;
+  border-radius:6px;
+  text-decoration:none;
+  color:black;
+}
+
+.news{
+  margin-bottom:8px;
+}
+
+.video-card{
+  display:block;
+  background:white;
+  border-radius:8px;
+  overflow:hidden;
+  text-decoration:none;
+  color:black;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.video-thumb{
+  width:100%;
+  height:150px;
+  object-fit:cover;
+}
+
+.video-title{
+  padding:10px;
+  font-size:14px;
+}
+
+.news-card{
+  padding:8px 0;
+  border-bottom:1px solid #eee;
+}
+
+.news-card a{
+  text-decoration:none;
+  color:#333;
+}
+
+.news-grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+gap:12px;
+}
+
+.news-card{
+display:block;
+background:white;
+border-radius:8px;
+overflow:hidden;
+text-decoration:none;
+color:black;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.news-thumb{
+width:100%;
+height:140px;
+object-fit:cover;
+}
+
+.news-title{
+padding:10px;
+font-size:14px;
+}
